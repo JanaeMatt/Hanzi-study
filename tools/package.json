@@ -1,0 +1,1 @@
+{"name":"hanzi-study-tools","private":true,"description":"Optional: rebuilds the data folder. The app itself needs none of this.","dependencies":{"chinese-lexicon":"1.0.43","opencc-js":"*"}}
